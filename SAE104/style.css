@@ -154,3 +154,37 @@ footer a {
 footer a:hover {
     color: var(--accent-cyan);
 }
+
+/* Barre d'onglets horizontaux type capture, adaptée au thème sombre */
+.tabs-bar-cyber {
+    background-color: rgba(17, 24, 39, 0.92);
+    border-bottom: 1px solid rgba(34, 211, 238, 0.22);
+    backdrop-filter: blur(10px);
+}
+
+.tabs-bar-cyber .nav-tabs {
+    border-bottom: none;
+    gap: 0;
+}
+
+.tabs-bar-cyber .nav-link {
+    border: none;
+    border-radius: 0;
+    padding: 0.85rem 1.4rem;
+    color: var(--text-main) !important;
+    font-weight: 500;
+    background-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tabs-bar-cyber .nav-link:hover {
+    background-color: rgba(34, 211, 238, 0.1);
+    color: var(--accent-cyan) !important;
+}
+
+.tabs-bar-cyber .nav-link.active,
+.tabs-bar-cyber .nav-link.active:hover {
+    background: linear-gradient(90deg, var(--accent-cyan), var(--accent-mint));
+    color: #090d16 !important;
+    font-weight: 700;
+}
