@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio | Hugo Huleux - BUT R&amp;T</title>
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Feuille de style personnalisée -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu de navigation (identique sur toutes les pages) -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hugo Huleux</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Afficher ou masquer le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="cv.html">CV</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" aria-current="page" href="portfolio.html" id="menuPortfolio" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Portfolio
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="menuPortfolio">
+                            <li><a class="dropdown-item active" href="portfolio.html">Vue d'ensemble</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="administrer.html">Administrer</a></li>
+                            <li><a class="dropdown-item" href="connecter.html">Connecter</a></li>
+                            <li><a class="dropdown-item" href="programmer.html">Programmer</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenu principal -->
+    <main class="py-5">
+        <div class="container">
+            <div class="mb-5">
+                <span class="badge badge-cyan mb-2 px-3 py-2">Compétences BUT R&amp;T — Année 1</span>
+                <h1 class="fw-bold mb-2">Mon <span class="text-gradient">Portfolio</span> de traces</h1>
+                <p class="text-muted-custom lead">
+                    Présentation des 3 compétences du BUT Réseaux et Télécommunications et des traces issues de mes SAE.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Compétence 1 : Administrer -->
+                <div class="col-lg-4">
+                    <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <i class="bi bi-hdd-network fs-1 text-info"></i>
+                            <span class="badge badge-cyan">SAE1.02 (Janvier)</span>
+                        </div>
+                        <h2 class="h4 fw-bold">Administrer</h2>
+                        <p class="text-muted-custom small flex-grow-1">
+                            Administrer les réseaux et l'Internet : configurer, maintenir et sécuriser les équipements et services réseaux.
+                            Les traces de la SAE1.02 seront ajoutées dès la réalisation du projet.
+                        </p>
+                        <a href="administrer.html" class="btn btn-outline-cyber w-100 mt-3">
+                            Accéder aux traces Administrer
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Compétence 2 : Connecter -->
+                <div class="col-lg-4">
+                    <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <i class="bi bi-broadcast-pin fs-1 text-success"></i>
+                            <span class="badge badge-mint">SAE1.03 (6 séances)</span>
+                        </div>
+                        <h2 class="h4 fw-bold">Connecter</h2>
+                        <p class="text-muted-custom small flex-grow-1">
+                            Connecter les utilisateurs et les réseaux : étudier les supports de transmission, signaux, impédance,
+                            bande passante et atténuation à travers la SAE1.03.
+                        </p>
+                        <a href="connecter.html" class="btn btn-cyber w-100 mt-3">
+                            Accéder aux traces Connecter
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Compétence 3 : Programmer -->
+                <div class="col-lg-4">
+                    <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <i class="bi bi-code-slash fs-1" style="color: var(--accent-purple);"></i>
+                            <span class="badge badge-purple">SAE1.04 &amp; SAE1.05</span>
+                        </div>
+                        <h2 class="h4 fw-bold">Programmer</h2>
+                        <p class="text-muted-custom small flex-grow-1">
+                            Programmer des outils et traiter des données : développement web (SAE1.04) et traitement de données
+                            (SAE1.05 en cours de réalisation).
+                        </p>
+                        <a href="programmer.html" class="btn btn-outline-cyber w-100 mt-3">
+                            Accéder aux traces Programmer
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rappel méthodologique -->
+            <div class="card card-cyber p-4 mt-5">
+                <h2 class="h5 fw-bold mb-2"><i class="bi bi-info-circle text-info me-2"></i>Organisation des traces et apprentissages critiques (AC)</h2>
+                <p class="text-muted-custom small mb-0">
+                    Chaque page de compétence regroupe des traces issues uniquement des SAE de première année, accompagnées d'une explication
+                    et des apprentissages critiques (AC) correspondants selon le programme national du BUT R&amp;T.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pied de page (identique sur toutes les pages) -->
+    <footer class="py-4 mt-5">
+        <div class="container">
+            <div class="row align-items-center gy-3">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-1 fw-bold text-white">Hugo Huleux</p>
+                    <p class="mb-0
