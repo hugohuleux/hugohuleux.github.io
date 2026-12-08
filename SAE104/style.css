@@ -1,4 +1,4 @@
-/* Palette et variables */
+//* Palette et variables */
 :root {
     --bg-dark: #0f172a;
     --bg-card: #1e293b;
@@ -27,42 +27,25 @@ main {
     flex: 1;
 }
 
-.menu-nav {
-    background-color: rgba(17, 24, 39, 0.92);
-    border-bottom: 1px solid rgba(34, 211, 238, 0.25);
-    backdrop-filter: blur(10px);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+/* Barre de navigation */
+.navbar-custom {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid rgba(34, 211, 238, 0.2);
+    backdrop-filter: blur(8px);
 }
 
-.menu-nav ul {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-}
-
-.menu-nav li a {
-    display: block;
-    padding: 0.9rem 1.5rem;
-    color: var(--text-main, #f1f5f9);
-    text-decoration: none;
-    font-weight: 500;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.menu-nav li a:hover {
-    background-color: rgba(34, 211, 238, 0.12);
-    color: var(--accent-cyan, #22d3ee);
-}
-
-.menu-nav li a.active {
-    background: linear-gradient(90deg, var(--accent-cyan, #22d3ee), var(--accent-mint, #34d399));
-    color: #090d16;
+.navbar-brand {
     font-weight: 700;
+    background: linear-gradient(90deg, var(--accent-cyan), var(--accent-mint));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
 }
+
+.nav-link {
+    color: var(--text-main) !important;
+    transition: color 0.2s ease;
+}
+
 .nav-link:hover,
 .nav-link.active {
     color: var(--accent-cyan) !important;
@@ -170,38 +153,4 @@ footer a {
 
 footer a:hover {
     color: var(--accent-cyan);
-}
-
-/* Barre d'onglets horizontaux type capture, adaptée au thème sombre */
-.tabs-bar-cyber {
-    background-color: rgba(17, 24, 39, 0.92);
-    border-bottom: 1px solid rgba(34, 211, 238, 0.22);
-    backdrop-filter: blur(10px);
-}
-
-.tabs-bar-cyber .nav-tabs {
-    border-bottom: none;
-    gap: 0;
-}
-
-.tabs-bar-cyber .nav-link {
-    border: none;
-    border-radius: 0;
-    padding: 0.85rem 1.4rem;
-    color: var(--text-main) !important;
-    font-weight: 500;
-    background-color: transparent;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.tabs-bar-cyber .nav-link:hover {
-    background-color: rgba(34, 211, 238, 0.1);
-    color: var(--accent-cyan) !important;
-}
-
-.tabs-bar-cyber .nav-link.active,
-.tabs-bar-cyber .nav-link.active:hover {
-    background: linear-gradient(90deg, var(--accent-cyan), var(--accent-mint));
-    color: #090d16 !important;
-    font-weight: 700;
 }
