@@ -3,109 +3,154 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Accueil | Hugo Huleux - BUT R&amp;T</title>
-    <!-- Bootstrap 5 CSS (CDN) -->
+    <title>Accueil | Hugo Huleux — BUT R&amp;T</title>
+    <!-- Bootstrap 5 CSS via CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons (CDN) -->
+    <!-- Bootstrap Icons via CDN -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <!-- Feuille de style personnalisée -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- Menu de navigation (à garder identique sur toutes les pages) -->
-    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Hugo Huleux</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Afficher ou masquer le menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="menuPrincipal">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="cv.html">CV</a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="portfolio.html" id="menuPortfolio" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                            Portfolio
-                        </a>
-                        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="menuPortfolio">
-                            <li><a class="dropdown-item" href="portfolio.html">Vue d'ensemble</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><a class="dropdown-item" href="administrer.html">Administrer</a></li>
-                            <li><a class="dropdown-item" href="connecter.html">Connecter</a></li>
-                            <li><a class="dropdown-item" href="programmer.html">Programmer</a></li>
-                        </ul>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
+    <!-- Barre de navigation avec <nav><ul><li> -->
+    <header class="menu-nav sticky-top">
+        <nav class="container d-flex flex-wrap align-items-center justify-content-between" aria-label="Navigation principale">
+            <a href="index.html" class="text-decoration-none fw-bold fs-5 text-gradient py-2">
+                <i class="bi bi-terminal-fill me-2" style="color: var(--accent-cyan);"></i>Hugo Huleux
+            </a>
+            <ul>
+                <li><a class="active" aria-current="page" href="index.html">Accueil</a></li>
+                <li><a href="cv.html">CV</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <!-- Contenu principal -->
     <main>
-        <!-- Section d'accueil -->
-        <section class="py-5">
-            <div class="container py-4">
+        <!-- Section Hero -->
+        <section class="hero-cyber py-5">
+            <div class="container py-lg-5">
                 <div class="row align-items-center g-5">
-                    <div class="col-md-4 text-center">
-                        <div class="avatar-hh" aria-label="Initiales HH">HH</div>
-                        <p class="mt-3 mb-0 small text-muted-custom">BUT R&amp;T — IUT de Béthune</p>
+                    <div class="col-lg-4 text-center">
+                        <div class="avatar-wrapper mb-3">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-hh" aria-label="Initiales HH">HH</div>
+                        </div>
+                        <span class="badge rounded-pill badge-mint px-3 py-2">
+                            <i class="bi bi-circle-fill me-1" style="font-size: 0.45rem;"></i> Alternance Réseaux &amp; Cyber
+                        </span>
                     </div>
-                    <div class="col-md-8 text-center text-md-start">
-                        <span class="badge badge-cyan mb-3 px-3 py-2">SAE1.04 — Se présenter sur Internet</span>
-                        <h1 class="display-5 fw-bold mb-3">
+
+                    <div class="col-lg-8 text-center text-lg-start">
+                        <span class="badge badge-cyan mb-2 px-3 py-2">
+                            <i class="bi bi-mortarboard me-1"></i> BUT Réseaux &amp; Télécommunications — IUT de Béthune
+                        </span>
+                        <h1 class="display-4 fw-bold mb-3">
                             Hugo <span class="text-gradient">Huleux</span>
                         </h1>
                         <p class="lead text-muted-custom mb-4">
-                            Étudiant en première année de BUT Réseaux et Télécommunications à l'IUT de Béthune.
-                            Je recherche une alternance en réseaux et souhaite m'orienter vers la cybersécurité.
+                            Étudiant en 1<sup>re</sup> année de <strong>BUT R&amp;T</strong> à l'Université d'Artois (Bac général Maths / NSI).
+                            Ce portfolio présente mon parcours, mon CV et mes traces de <strong>SAE</strong> en vue d'une alternance en réseaux et cybersécurité.
                         </p>
-                        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start">
-                            <a href="portfolio.html" class="btn btn-cyber btn-lg px-4">Voir mon portfolio</a>
-                            <a href="cv.html" class="btn btn-outline-cyber btn-lg px-4">Consulter mon CV</a>
+                        <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                            <a href="portfolio.html" class="btn btn-cyber btn-lg px-4">
+                                <i class="bi bi-grid-1x2 me-2"></i>Explorer le Portfolio
+                            </a>
+                            <a href="cv.html" class="btn btn-outline-cyber btn-lg px-4">
+                                <i class="bi bi-file-earmark-person me-2"></i>Voir mon CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indicateurs clés -->
+                <div class="row g-3 mt-5">
+                    <div class="col-6 col-md-3">
+                        <div class="card card-cyber p-3 text-center h-100">
+                            <span class="h4 fw-bold text-gradient mb-1">BUT R&amp;T</span>
+                            <span class="small text-muted-custom">1<sup>re</sup> année — Béthune</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card card-cyber p-3 text-center h-100">
+                            <span class="h4 fw-bold text-gradient mb-1">3 Pôles</span>
+                            <span class="small text-muted-custom">Admin · Connecter · Prog</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card card-cyber p-3 text-center h-100">
+                            <span class="h4 fw-bold text-gradient mb-1">SAE1.03</span>
+                            <span class="small text-muted-custom">Transmission &amp; mesures</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <div class="card card-cyber p-3 text-center h-100">
+                            <span class="h4 fw-bold text-gradient mb-1">SAE1.04 / 1.05</span>
+                            <span class="small text-muted-custom">Web &amp; données</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Aperçu rapide des 3 compétences -->
-        <section class="py-4">
+        <!-- Cartes des 3 compétences -->
+        <section class="py-5">
             <div class="container">
-                <h2 class="h4 fw-bold mb-4">Compétences du BUT R&amp;T</h2>
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end mb-4 gap-2">
+                    <div>
+                        <span class="badge badge-cyan mb-2">Compétences BUT R&amp;T</span>
+                        <h2 class="h3 fw-bold mb-0">Mes projets et traces de SAE</h2>
+                    </div>
+                    <a href="portfolio.html" class="btn btn-sm btn-outline-cyber">
+                        Vue d'ensemble du portfolio <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+
                 <div class="row g-4">
                     <div class="col-md-4">
-                        <div class="card card-cyber h-100 p-4">
-                            <div class="mb-3"><i class="bi bi-hdd-network fs-2 text-info"></i></div>
+                        <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                            <div class="icon-box icon-box-cyan mb-3">
+                                <i class="bi bi-hdd-network"></i>
+                            </div>
                             <h3 class="h5 fw-bold">Administrer</h3>
                             <p class="text-muted-custom small flex-grow-1">
-                                Administration des réseaux et des systèmes. Traces à venir avec la SAE1.02.
+                                Préparation de la <strong>SAE1.02</strong> (janvier 2027) : bases de l'administration réseau, adressage et configuration d'équipements.
                             </p>
-                            <a href="administrer.html" class="btn btn-sm btn-outline-cyber mt-2">Voir les traces</a>
+                            <a href="administrer.html" class="btn btn-sm btn-outline-cyber mt-3">
+                                Accéder aux traces
+                            </a>
                         </div>
                     </div>
+
                     <div class="col-md-4">
-                        <div class="card card-cyber h-100 p-4">
-                            <div class="mb-3"><i class="bi bi-broadcast-pin fs-2 text-success"></i></div>
+                        <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                            <div class="icon-box icon-box-mint mb-3">
+                                <i class="bi bi-broadcast-pin"></i>
+                            </div>
                             <h3 class="h5 fw-bold">Connecter</h3>
                             <p class="text-muted-custom small flex-grow-1">
-                                Transmission de signaux, câblage et mesures à travers la SAE1.03.
+                                <strong>SAE1.03</strong> (6 séances en binôme) : étude d'un dispositif de transmission, simulations, bande passante et atténuation.
                             </p>
-                            <a href="connecter.html" class="btn btn-sm btn-outline-cyber mt-2">Voir les traces</a>
+                            <a href="connecter.html" class="btn btn-sm btn-cyber mt-3">
+                                Accéder aux traces
+                            </a>
                         </div>
                     </div>
+
                     <div class="col-md-4">
-                        <div class="card card-cyber h-100 p-4">
-                            <div class="mb-3"><i class="bi bi-code-slash fs-2" style="color: var(--accent-purple);"></i></div>
+                        <div class="card card-cyber h-100 p-4 d-flex flex-column">
+                            <div class="icon-box icon-box-purple mb-3">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
                             <h3 class="h5 fw-bold">Programmer</h3>
                             <p class="text-muted-custom small flex-grow-1">
-                                Développement et traitement de données avec la SAE1.05 et ce site web.
+                                <strong>SAE1.04</strong> (création de ce site responsive) et <strong>SAE1.05</strong> (traitement et structuration de données).
                             </p>
-                            <a href="programmer.html" class="btn btn-sm btn-outline-cyber mt-2">Voir les traces</a>
+                            <a href="programmer.html" class="btn btn-sm btn-outline-cyber mt-3">
+                                Accéder aux traces
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -113,8 +158,8 @@
         </section>
     </main>
 
-    <!-- Pied de page (à garder identique sur toutes les pages) -->
-    <footer class="py-4 mt-5">
+    <!-- Pied de page -->
+    <footer class="py-4 mt-auto">
         <div class="container">
             <div class="row align-items-center gy-3">
                 <div class="col-md-6 text-center text-md-start">
@@ -137,7 +182,7 @@
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS Bundle (CDN) -->
+    <!-- Bootstrap 5 JS Bundle via CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
