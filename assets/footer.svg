@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="900" height="110" role="img" aria-label="Pied de page">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient><clipPath id="c"><rect width="900" height="110" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="900" height="110" fill="url(#bg)"/>
+<path d="M0 40 Q 112 10 225 40 T 450 40 T 675 40 T 900 40 T 1125 40 T 1350 40 T 1575 40 T 1800 40 V 120 H0 Z" fill="#22d3ee" opacity=".25" transform="translate(0 20)"><animateTransform attributeName="transform" type="translate" values="0 20;-900 20" dur="12s" repeatCount="indefinite"/></path>
+<path d="M0 40 Q 112 10 225 40 T 450 40 T 675 40 T 900 40 T 1125 40 T 1350 40 T 1575 40 T 1800 40 V 120 H0 Z" fill="#34d399" opacity=".22" transform="translate(-900 38)"><animateTransform attributeName="transform" type="translate" values="-900 38;0 38" dur="16s" repeatCount="indefinite"/></path>
+<text x="450" y="62" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#e2e8f0">Site réalisé par Hugo Huleux · BUT R&amp;T · IUT de Béthune · Université d'Artois</text></g>
+</svg>
