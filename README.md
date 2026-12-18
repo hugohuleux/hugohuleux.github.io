@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Hugo Huleux, étudiant en BUT Réseaux et Télécommunications" width="100%">
+<img src="assets/banner-reseau.svg" alt="Hugo Huleux, étudiant en BUT Réseaux et Télécommunications" width="100%">
 
 <br>
 
@@ -55,4 +55,4 @@
 - ✉️ [huleuxhugo9@gmail.com](mailto:huleuxhugo9@gmail.com)
 - 🐙 [github.com/hugohuleux](https://github.com/hugohuleux)
 
-<img src="assets/footer.svg" alt="Site réalisé par Hugo Huleux, BUT R&T, IUT de Béthune, Université d'Artois" width="100%">
+<img src="assets/footer-reseau.svg" alt="Site réalisé par Hugo Huleux, BUT R&T, IUT de Béthune, Université d'Artois" width="100%">
