@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12" width="900" height="12" role="presentation">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="900" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#34d399"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
-<line x1="0" y1="6" x2="900" y2="6" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="40 16"><animate attributeName="stroke-dashoffset" values="0;-56" dur="1.6s" repeatCount="indefinite"/></line>
-</svg>
